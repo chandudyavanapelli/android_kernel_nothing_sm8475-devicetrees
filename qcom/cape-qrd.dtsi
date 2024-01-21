@@ -3,6 +3,7 @@
 #include "cape-pmic-overlay.dtsi"
 #include "waipio-thermal-overlay.dtsi"
 #include <dt-bindings/phy/qcom,usb3-4nm-qmp-combo.h>
+#include "display/display/cape-sde-display-qrd.dtsi"
 
 &soc {
 	gpio_keys {
