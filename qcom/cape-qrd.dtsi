@@ -3,7 +3,10 @@
 #include "cape-pmic-overlay.dtsi"
 #include "waipio-thermal-overlay.dtsi"
 #include <dt-bindings/phy/qcom,usb3-4nm-qmp-combo.h>
+#include <dt-bindings/clock/qcom,camcc-waipio.h>
 #include "display/display/cape-sde-display-qrd.dtsi"
+#include "audio/cape-audio-qrd.dtsi"
+#include "camera/agenda-camera-sensor.dtsi"
 
 &soc {
 	gpio_keys {
